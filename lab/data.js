@@ -315,7 +315,7 @@ window.DGQ_DATA = {
         "MVC",
         "OOP"
       ],
-      "image": "assets/img/mini-rogue.svg",
+      "image": "assets/img/mini-rogue.png",
       "imageAlt": "Ilustración conceptual de una mazmorra",
       "url": "https://github.com/Daviiid07/Mini-Rogue/",
       "category": "Videojuegos"
