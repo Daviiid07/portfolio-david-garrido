@@ -1,113 +1,83 @@
-# NEXUS Lab — Portfolio David Garrido Quiles
+# NEXUS Lab — Portfolio personal
 
-Portfolio personal interactivo inspirado en las interfaces holográficas de la ciencia ficción.
-Incluye una sala tecnológica en tres dimensiones, seis estaciones, un núcleo central con un
-asistente por comandos y un modo clásico que conserva el portfolio anterior.
+Portfolio interactivo de David Garrido Quiles, estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM), inspirado en las interfaces holográficas y los laboratorios tecnológicos de ciencia ficción.
 
-## Cómo probarlo
+El proyecto transforma el concepto tradicional de portfolio en una experiencia inmersiva, donde los visitantes pueden explorar un entorno 3D e interactuar con diferentes estaciones para conocer mi perfil profesional.
 
-1. Descomprime el ZIP.
-2. En la carpeta del proyecto abre `index.html` con Chrome, Edge o Firefox.
-3. También puedes abrir la carpeta en VS Code y usar Live Server, o iniciar un servidor local:
+## 🌐 Versiones del portfolio
 
-```bash
-python -m http.server 8000
-```
+- **[NEXUS Lab — Versión 2.0](https://daviiid07.github.io/portfolio-david-garrido/):** experiencia interactiva en un laboratorio tecnológico tridimensional.
+- **[Portfolio clásico — Versión 1.0](https://daviiid07.github.io/portfolio-david-garrido/clasico.html):** versión original con una presentación tradicional, minimalista y profesional.
 
-Después entra en `http://localhost:8000`. No hay que instalar dependencias, ejecutar npm
-ni configurar una base de datos. El modo interactivo funciona con sus archivos locales.
+## 📈 Evolución del proyecto
 
-## Contenido
+### Versión 1.0 — Portfolio clásico
 
-- **Proyectos**: Reaction Lights, BarberApp, BibliotecaApp y Mini-Rogue. Buscador, filtros,
-  información técnica, previsualización de imagen y enlace al código publicado.
-- **Tecnologías**: las seis categorías y las 26 tecnologías del portfolio original.
-- **Sobre mí**: foto, historia, motivaciones e intereses.
-- **Formación**: estudios, cursos, certificaciones y enlaces de verificación.
-- **Experiencia**: NTT Data y Tecnobit, periodos y responsabilidades.
-- **Contacto**: GitHub, LinkedIn, email, opción de copia y ubicación.
-- **Terminal NEXUS**: comandos, historial con las flechas y consultas por palabras clave.
+La primera versión nació con el objetivo de disponer de un espacio personal donde presentar mi formación académica, experiencia profesional, habilidades técnicas y proyectos de desarrollo de software.
 
-### Controles
+Fue desarrollada utilizando HTML, CSS y JavaScript, con un diseño responsive y un sistema de selección entre modo claro y oscuro.
 
-- Pulsa una estación 3D o uno de los iconos de la barra inferior.
-- Arrastra la escena para girar la cámara, o utiliza las flechas y el botón de restablecimiento.
-- Las ventanas se pueden mover en escritorio, minimizar, maximizar y cerrar. Escape cierra la activa.
-- El botón de iluminación alterna los temas y recuerda la preferencia en el navegador.
-- El altavoz permite activar voluntariamente la voz del asistente, si el navegador dispone de
-  síntesis de voz.
-- **Modo clásico** abre `clasico.html` y permite volver al laboratorio.
+### Versión 2.0 — NEXUS Lab
 
-### Terminal
+La segunda versión surge con el propósito de ofrecer una experiencia más creativa, innovadora e interactiva, manteniendo el contenido de la versión original.
 
-`help`, `whoami`, `ls`, `projects`, `skills`, `education`, `experience`,
-`contact`, `github`, `open projects`, `ask Reaction Lights`, `ask experiencia`,
-`theme`, `voice`, `status`, `date`, `home`, `clear`.
+Inspirada en las interfaces holográficas de JARVIS, incorpora un laboratorio 3D, un escritorio virtual, estaciones interactivas y un asistente denominado NEXUS.
 
-NEXUS es una simulación local con respuestas predefinidas a partir de los datos del portfolio;
-no utiliza IA generativa, no necesita claves API y no envía las consultas a un servidor.
+Ambas versiones conviven dentro del mismo proyecto, permitiendo al visitante elegir la experiencia que prefiera.
 
-Los proyectos se muestran como fichas e imágenes (no se inventan demos ejecutables).
-La imagen de Mini-Rogue es una ilustración conceptual propia, no una captura del videojuego.
+## ✨ Características
 
-## Estructura
+- **Entorno 3D interactivo:** laboratorio tecnológico con cámara giratoria, iluminación holográfica y estaciones interactivas.
+- **Escritorio virtual:** sistema de ventanas que permite explorar los diferentes apartados del portfolio.
+- **Asistente NEXUS:** mensajes contextuales, notificaciones y síntesis de voz.
+- **Terminal interactiva:** comandos personalizados para consultar información sobre mi perfil y mis proyectos.
+- **Explorador de proyectos:** búsqueda, filtrado, previsualización y acceso al código fuente.
+- **Modo claro y oscuro:** personalización visual con persistencia de preferencias.
+- **Diseño responsive:** adaptación a diferentes tamaños de pantalla.
+- **Modo clásico:** acceso alternativo a la versión original del portfolio.
 
-```text
-portfolio-dgq-lab/
-├── index.html               # Entrada del laboratorio interactivo
-├── clasico.html             # Portfolio clásico
-├── style.css                # Estilos originales del modo clásico
-├── script.js                # Lógica original del modo clásico
-├── lab/
-│   ├── app.js               # Ventanas, terminal, filtros, tema y voz
-│   ├── scene.js             # Geometría 3D, proyección, cámara e interacciones
-│   ├── data.js              # Contenido de los módulos del portfolio
-│   ├── lab.css              # Estilos y adaptación responsive
-│   └── favicon.svg
-├── assets/img/              # Imágenes originales e ilustración local
-└── README.md
-```
+## 🧩 Módulos
 
-La escena está construida con geometría procedural y proyección 3D en Canvas 2D.
-Es una visualización 3D real en coordenadas espaciales, renderizada mediante proyección
-de polígonos (no utiliza WebGL, Three.js ni modelos de terceros). El modo interactivo
-no carga fuentes, imágenes ni dependencias mediante CDN.
+| Módulo | Descripción |
+|---|---|
+| Proyectos | Aplicaciones y proyectos de desarrollo de software. |
+| Tecnologías | Lenguajes, frameworks, bases de datos y herramientas. |
+| Formación | Estudios, cursos y certificaciones. |
+| Experiencia | Trayectoria profesional y periodos formativos. |
+| Sobre mí | Presentación personal, intereses y objetivos profesionales. |
+| Contacto | Canales de comunicación y redes profesionales. |
+| NEXUS | Terminal y asistente interactivo. |
 
-## Actualización del contenido
+## 🛠️ Tecnologías utilizadas
 
-Edita `lab/data.js` para modificar proyectos, habilidades, formación, experiencia y
-contacto en el laboratorio. Actualiza también `clasico.html` si quieres que ambas
-versiones muestren los mismos cambios. La introducción del laboratorio se encuentra en
-`index.html`. Las imágenes se guardan bajo `assets/img/`.
+- **HTML5:** estructura semántica.
+- **CSS3:** diseño, animaciones y adaptación responsive.
+- **JavaScript Vanilla:** lógica e interactividad.
+- **Canvas API:** renderizado y proyección de geometría tridimensional.
+- **Web Speech API:** síntesis de voz del asistente.
+- **LocalStorage:** persistencia de preferencias.
+- **GitHub Pages:** alojamiento y publicación.
 
-## Publicación en GitHub Pages
+El proyecto funciona íntegramente en el navegador, sin necesidad de backend ni dependencias externas en su modo interactivo.
 
-El repositorio original es https://github.com/Daviiid07/portfolio-david-garrido.
-
-Para no perder el portfolio actual, primero prueba la nueva versión localmente y crea
-una rama de prueba:
+## 💻 Ejecución local
 
 ```bash
-git switch -c laboratorio-nexus
+git clone https://github.com/Daviiid07/portfolio-david-garrido.git
+cd portfolio-david-garrido
 ```
 
-Copia el contenido de este proyecto (no la carpeta contenedora) en la raíz de tu repositorio.
-Recuerda mantener intacta la carpeta oculta `.git` de tu repositorio.
-Con Git revisa los cambios y crea un commit:
+Abre el archivo `index.html` en el navegador o utiliza Live Server.
 
-```bash
-git status
-git add .
-git commit -m "Añadir portfolio interactivo NEXUS Lab"
-git push -u origin laboratorio-nexus
-```
+## 👨‍💻 Autor
 
-Cuando estés satisfecho con la nueva versión, fusiona la rama con la rama que publica
-GitHub Pages. Mantiene rutas relativas y no necesita compilación ni servidor backend.
-No se ha cambiado ni publicado automáticamente el repositorio original.
+**David Garrido Quiles**
 
-## Créditos
+Estudiante de Desarrollo de Aplicaciones Multiplataforma, apasionado por el desarrollo de software, el backend y la inteligencia artificial.
 
-Contenido, foto, capturas y enlaces: portfolio original de David Garrido Quiles.
-Diseño visual NEXUS y geometría del laboratorio: creación original para esta versión.
-El modo clásico mantiene sus fuentes e iconos externos originales.
+- [GitHub](https://github.com/Daviiid07)
+- [LinkedIn](https://www.linkedin.com/in/david-garrido-quiles-91a9652b9/)
+
+---
+
+*Un portfolio en constante evolución que no solo muestra proyectos, sino que constituye una experiencia interactiva por sí mismo.*
