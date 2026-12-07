@@ -1411,3 +1411,8 @@ body.light .footer-bottom {
         scroll-behavior: auto;
     }
 }
+/* Acceso a la nueva experiencia; menú móvil en pantallas intermedias. */
+@media (min-width:769px) and (max-width:1100px) {
+  .nav-desktop { gap: 12px; }
+  .nav-desktop a { font-size: 13px; }
+}
